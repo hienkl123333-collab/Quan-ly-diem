@@ -69,4 +69,4 @@ st.write(f"Xếp loại: {sv['Xep_loai']}")
 #8. Biểu đồ và thông tin người tạo
 st.subheader("Biểu đồ")
 st.pyplot(fig)
-st.caption("Người tạo: HỌ VÀ TÊN - MSSV: 00000000")
+st.caption("Người tạo: Nguyễn Minh Hiền - MSSV: 045204003582")
